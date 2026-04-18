@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eFootball Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>⚽ eFootball Hub</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#players">Players</a>
+            <a href="#news">News</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to eFootball World</h2>
+        <p>Latest updates, players, and gameplay info</p>
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <!-- Players Section -->
+    <section id="players" class="section">
+        <h2>Top Players</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Lionel Messi</h3>
+                <p>Position: Forward</p>
+            </div>
+            <div class="card">
+                <h3>Cristiano Ronaldo</h3>
+                <p>Position: Forward</p>
+            </div>
+            <div class="card">
+                <h3>Kylian Mbappé</h3>
+                <p>Position: Forward</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section">
+        <h2>Latest News</h2>
+        <ul id="newsList">
+            <li>New eFootball update released!</li>
+            <li>Top players ratings updated</li>
+        </ul>
+        <button onclick="addNews()">Add News</button>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact">
+        <p>© 2026 eFootball Hub | Made by You 😎</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
